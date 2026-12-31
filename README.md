@@ -24,10 +24,12 @@ refer to [this guide](https://gist.github.com/sindresorhus/a39789f98801d908bbc7f
 ## Compatibility
 
 This package is compatible with:
+
 1. [Pure ESM environments](https://gist.github.com/sindresorhus/a39789f98801d908bbc7ff3ecc99d99c)
 1. [ECMAScript 2020 (11th Edition)](https://en.wikipedia.org/wiki/ECMAScript_version_history#11th_Edition_%E2%80%93_ECMAScript_2020) standard.
 
 ## Support the Project
+
 If you find this project useful and would like to support its development, consider sponsoring or contributing:
 
 - [Become a sponsor to Borewit](https://github.com/sponsors/Borewit)
@@ -42,6 +44,7 @@ A `rate-limit-threshold` helps enforce rate limits by restricting the maximum nu
 More information about rate limiting can be found [here](https://en.wikipedia.org/wiki/Rate_limiting).
 
 Example
+
 ```js
 import { RateLimitThreshold } from 'rate-limit-threshold';
 
@@ -70,6 +73,7 @@ new RateLimitThreshold(requests, period);
 ```
 
 ##### Parameters:
+
 -  `requests` (number): The maximum number of requests allowed within the specified period.
 -  `period` (number): The time period (in seconds) within which the specified number of requests are allowed.
 

@@ -22,7 +22,7 @@
     "url": "https://github.com/Borewit/rate-limit/issues"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.4.14",
+    "@biomejs/biome": "2.6.12",
     "@types/chai": "^5.2.3",
     "@types/debug": "^4.1.12",
     "@types/mocha": "^10.0.4",
@@ -31,8 +31,6 @@
     "chai": "^6.2.2",
     "del-cli": "^7.0.0",
     "mocha": "^11.7.5",
-    "remark-cli": "^12.0.0",
-    "remark-preset-lint-recommended": "^7.0.0",
     "ts-node": "^10.9.1",
     "typescript": "^6.0.3"
   },
@@ -41,9 +39,7 @@
     "compile-lib": "tsc -p lib",
     "compile-test": "tsc -p test",
     "compile": "yarn run compile-lib && yarn run compile-test",
-    "lint-ts": "biome check",
-    "lint-md": "remark -u preset-lint-recommended .",
-    "lint": "yarn run lint-md && yarn run lint-ts",
+    "lint": "biome check",
     "test": "TS_NODE_PROJECT=test/tsconfig.json mocha",
     "build": "yarn run clean && npm run compile",
     "prepublishOnly": "yarn run build",
